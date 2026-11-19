@@ -96,6 +96,7 @@ function app(
 }
 
 const ajeStore = 'https://play.google.com/store/apps/details?id=com.aje.app'
+const ubefuStore = 'https://play.google.com/store/apps/details?id=com.ubefu.lms'
 
 export const projects: Project[] = [
   app({
@@ -168,6 +169,9 @@ export const projects: Project[] = [
     mark: 'U',
     markClass: 'bg-[#1e3a5f] text-[#e8eef6]',
     icon: '/projects/ubefu/icon.png',
+    badge: 'On Google Play',
+    links: [{ label: 'Play Store', href: ubefuStore }],
+    primaryLink: { label: 'Play Store', href: ubefuStore },
     summary: 'Ubefu is an LMS that Ihifix uses to carry out their digital training.',
     lead: 'Ubefu is an LMS that Ihifix uses to carry out their digital training. It covers assignments, course material, live classes, and progress.',
     glance: 'Ihifix’s LMS for digital training. Classes, assignments, live sessions, and grades.',
