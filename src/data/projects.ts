@@ -156,14 +156,6 @@ export const projects: Project[] = [
     ],
   }),
   app({
-    slug: 'zuri-flex',
-    title: 'Zuri flex',
-    mark: 'Z',
-    markClass: 'bg-[#5b21b6] text-[#f5f3ff]',
-    icon: '/projects/zuri-flex/mark.png',
-    iconClass: 'size-24 rounded-[1.15rem] object-cover',
-  }),
-  app({
     slug: 'ubefu',
     title: 'Ubefu',
     mark: 'U',
@@ -212,6 +204,58 @@ export const projects: Project[] = [
         title: 'Mobile',
         paragraphs: [
           'Students get a push when new work is posted. They can submit a photo of homework and join a class discussion from the phone.',
+        ],
+      },
+    ],
+  }),
+  app({
+    slug: 'qrateart',
+    title: 'QrateArt',
+    mark: 'Q',
+    markClass: 'bg-[#f15a22] text-[#fff7f2]',
+    icon: '/projects/qrateart/icon.png',
+    summary:
+      'QrateArt is a blockchain-powered art and social app. Artists, galleries, collectors, merchants, and enthusiasts discover work, share posts, and join exhibitions, auctions, and workshops.',
+    lead: 'QrateArt connects artists, galleries, collectors, merchants, and art enthusiasts in one place. People discover artworks, show their own work, and take part in exhibitions, auctions, and workshops.',
+    glance:
+      'A mobile art network for discovery, posts, profiles, auctions, and exhibitions. Built in Flutter with Riverpod and REST APIs.',
+    meta: [
+      { label: 'Role', value: 'Flutter Mobile Developer' },
+      { label: 'Platform', value: 'Android & iOS' },
+    ],
+    technologies: ['Flutter', 'Dart', 'Riverpod', 'REST APIs', 'Dio'],
+    gallery: [
+      { src: '/projects/qrateart/login.png', alt: 'QrateArt sign-in screen' },
+      { src: '/projects/qrateart/following.jpg', alt: 'QrateArt following feed with artwork posts' },
+      { src: '/projects/qrateart/trends.jpg', alt: 'QrateArt trends with trending artworks' },
+      { src: '/projects/qrateart/collections.jpg', alt: 'QrateArt collections, including Qrate’s selection' },
+      { src: '/projects/qrateart/filters.jpg', alt: 'QrateArt collection filters for inspired, guest-curated, and Qrate selection' },
+      { src: '/projects/qrateart/menu.jpg', alt: 'QrateArt menu with collections, auctions, exhibitions, workshops, and magazine' },
+    ],
+    highlights: [
+      'Accounts for artists, galleries, art-supply merchants, and Qraters.',
+      'Artwork discovery across artists and categories.',
+      'A social timeline for posts, likes, and comments.',
+      'Artist profiles for portfolios and creative identity.',
+      'Auctions, exhibitions, and workshops.',
+    ],
+    sections: [
+      {
+        title: 'The network',
+        paragraphs: [
+          'Sign-in supports more than one kind of account: artists, art galleries, art-supply merchants, and Qraters. From there, people explore artworks, follow a timeline, and open collections, auctions, exhibitions, workshops, and the magazine.',
+        ],
+      },
+      {
+        title: 'Discovery and conversation',
+        paragraphs: [
+          'The home feed has Timeline, Following, and Trends. People publish posts, like and comment, and move through trending work, galleries to follow, and artists. Collections can be filtered by what inspired them, guest curation, or Qrate’s own selection.',
+        ],
+      },
+      {
+        title: 'How it was built',
+        paragraphs: [
+          'The mobile app is Flutter and Dart, with Riverpod for state and Dio for REST APIs. The work covered authentication, user management, reusable screens, loading and error states, and navigation across those roles. Features are structured with MVVM, and Android releases were prepared from the same app.',
         ],
       },
     ],
