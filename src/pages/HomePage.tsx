@@ -1,4 +1,5 @@
 import { About } from '../components/sections/About'
+import { Backend } from '../components/sections/Backend'
 import { Contact } from '../components/sections/Contact'
 import { Experience } from '../components/sections/Experience'
 import { Hero } from '../components/sections/Hero'
@@ -10,6 +11,7 @@ export function HomePage() {
       <Hero />
       <About />
       <Work />
+      <Backend />
       <Experience />
       <Contact />
     </>

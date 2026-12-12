@@ -271,12 +271,6 @@ export type MoreWorkItem = {
 
 export const moreWork: MoreWorkItem[] = [
   {
-    title: 'Open source',
-    summary:
-      'A reusable Flutter package will be listed here, with a link to the source once it is published.',
-    action: 'View source',
-  },
-  {
     title: 'More on GitHub',
     summary: 'Experiments, utilities, and earlier Flutter work.',
     action: 'View GitHub',

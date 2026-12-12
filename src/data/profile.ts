@@ -11,7 +11,7 @@ export const profile = {
   summary:
     'I’m Peter Osas — a Flutter and mobile developer. I also build backends with Python and FastAPI.',
   cvUrl: '/cv.pdf',
-  githubUrl: 'https://github.com/',
+  githubUrl: 'https://github.com/ojaciper',
   linkedinUrl: 'https://www.linkedin.com/in/peterosas/',
   email: 'osaspeter6@gmail.com',
   phone: '+234 708 798 6360',
@@ -21,6 +21,7 @@ export const profile = {
 
 export const navItems: NavItem[] = [
   { label: 'Work', href: '/#work' },
+  { label: 'Backend', href: '/#backend' },
   { label: 'About', href: '/#about' },
   { label: 'Experience', href: '/#experience' },
   { label: 'Contact', href: '/#contact' },
